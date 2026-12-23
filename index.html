@@ -673,6 +673,9 @@
   <button type="button" id="full">⛶ Schermo intero</button>
 </div>
 
+<!-- phrases.js is private and optional. When it is missing, the template phrases stay. -->
+<script src="phrases.example.js"></script>
+<script src="phrases.js"></script>
 <script>
 (() => {
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -710,12 +713,7 @@
     },
   ];
 
-  const JOKES = [
-    "Dolcetto o scherzetto?",
-    "Chi perde lava i piatti… al buio",
-    "Non guardate sotto il divano",
-    "Chi ha finito tutte le caramelle?",
-  ];
+  const JOKES = window.PHRASES;
 
   /* ---------- Title and jokes ---------- */
   const titleEl = document.getElementById("title");

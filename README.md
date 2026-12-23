@@ -25,6 +25,16 @@ The night runs by itself and moves through five places: a graveyard, a haunted h
 | M | Blood moon |
 | F | Full screen |
 
+## Use your own phrases
+
+The phrases under the title come from a config file. Copy the template, then edit the copy:
+
+```bash
+cp phrases.example.js phrases.js
+```
+
+Git ignores `phrases.js`, so your phrases stay on your computer. Without this file, the page shows the template phrases.
+
 ## Run it
 
 Open `index.html` in a browser. There is no build step and there are no dependencies. Only the fonts come from Google Fonts.
